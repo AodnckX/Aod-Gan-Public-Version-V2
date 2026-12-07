@@ -1,0 +1,6 @@
+{
+  "name": "AodGan",
+  "description": "Asisten AI pribadi mobile-first & PWA-ready bernama AodGan dengan 3 mode kecerdasan, alat Tools terpadu, dan pemrosesan multi-file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
